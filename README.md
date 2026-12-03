@@ -82,3 +82,7 @@ above. No external referee has reviewed the formalization. Apache License 2.0.
 
 Cite all versions with [10.5281/zenodo.24774720](https://doi.org/10.5281/zenodo.24774720), or v1.0.0 with
 [10.5281/zenodo.24774721](https://doi.org/10.5281/zenodo.24774721). `CITATION.cff` has the full entry.
+
+The companion paper, *The eighth-interval bridge and the weight-two transfer for quartic characters,
+formalized in Lean*, is [10.5281/zenodo.24775177](https://doi.org/10.5281/zenodo.24775177) (v1.0:
+[10.5281/zenodo.24775178](https://doi.org/10.5281/zenodo.24775178)).
