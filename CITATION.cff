@@ -15,6 +15,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24774721
     description: "Version v1.0.0"
+  - type: other
+    value: PALOMAR-2026-12-03-000099
+    description: "Palomar registration (version 1.0.2, commit e36b7d46a9afd5179f844c31f1a9a97abaebbbe6)"
 license: Apache-2.0
 repository-code: "https://github.com/jkfarland-bot/QuarticBridge"
 keywords:

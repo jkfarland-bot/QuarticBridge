@@ -9,6 +9,9 @@ continues [QuarterSumLadder](https://github.com/jkfarland-bot/Quartersumladder) 
 [BandParity](https://github.com/jkfarland-bot/Bandparity) (Paper I), whose developments are copied
 unchanged into `QuarterSumLadder/` and `BandParity/`.
 
+Registered with Palomar as **PALOMAR-2026-12-03-000099** (version 1.0.2, commit
+e36b7d46a9afd5179f844c31f1a9a97abaebbbe6).
+
 ## Part A: the even class (`p ≡ 1 (mod 8)`)
 
 `χ` is a quartic character modulo `p` with values in `ℤ[i]`, so `χ` is even and `w = χ(2) = ±1`.
@@ -97,6 +100,7 @@ formalization. No external referee has reviewed the formalization. Apache Licens
 
 Cite all versions with [10.5281/zenodo.24774720](https://doi.org/10.5281/zenodo.24774720), or v1.0.0 with
 [10.5281/zenodo.24774721](https://doi.org/10.5281/zenodo.24774721). `CITATION.cff` has the full entry.
+The Palomar registration is PALOMAR-2026-12-03-000099.
 
 The companion paper, *The eighth-interval bridge and the weight-two transfer for quartic characters,
 formalized in Lean*, is [10.5281/zenodo.24775177](https://doi.org/10.5281/zenodo.24775177) (v1.0:
