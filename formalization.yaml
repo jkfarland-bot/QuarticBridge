@@ -14,8 +14,8 @@ project:
     modulo 8; for p = 5 (mod 16) the equivalence of 8 | beta_3 - (1 - i) beta, 2 | beta + F_0 and an odd
     number of quadratic residues in (0, p/8); the next bit (1 + i)^3 | beta + F_0 - 2 as a congruence
     modulo 4; the cross-level identity 2k = B_(2,(./p)) - sum (m/p) floor(m^2/p); and the twist units:
-    for every even function psi on residues modulo 2^N (N >= 2) whose values on odd residues are
-    congruent to 1 modulo an element pi with pi | 1 + i, the sum of chi(a) psi(a) a over a < 2^N p is
+    for every even function psi on residues modulo 2^N (N >= 2) that vanishes on even residues and whose
+    values on odd residues are congruent to 1 modulo an element pi with pi | 1 + i, the sum of chi(a) psi(a) a over a < 2^N p is
     2^(N+1) p u with u = 1 modulo pi, so that B_(1,chi psi)/2 is a unit at 2 for every even character
     psi of 2-power conductor.
   authors:
