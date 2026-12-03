@@ -1,0 +1,25 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "QuarticBridge.lambda_pow_dvd_iff",
+    "QuarticBridge.weight_two_moment_identity",
+    "QuarticBridge.quarter_moment_mod_lambda",
+    "QuarticBridge.weight_two_transfer",
+    "QuarticBridge.weight_two_fifth_bit",
+    "QuarticBridge.eighth_interval_bridge",
+    "QuarticBridge.eighth_interval_bit",
+    "QuarticBridge.eighth_interval_next_bit",
+    "QuarticBridge.cross_level_identity",
+    "QuarticBridge.twist_units",
+    "QuarticBridge.beta3_half_lambda_unit",
+    "QuarticBridge.beta_coordinates_odd"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

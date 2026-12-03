@@ -1,0 +1,25 @@
+name = "QuarticBridge"
+version = "0.1.0"
+defaultTargets = ["QuarterSumLadder", "BandParity", "QuarticBridge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "QuarterSumLadder"
+
+[[lean_lib]]
+name = "BandParity"
+
+[[lean_lib]]
+name = "QuarticBridge"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

@@ -1,0 +1,188 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "QuarticBridge: the weight-two transfer and the eighth-interval bridge"
+  description: >-
+    Part A, for a prime p = 1 (mod 8) and a quartic character chi (even, w = chi(2) = +-1): the
+    weight-two identity (7 + 2w) B_(2,chi) = 4 (p Omega - 4 Q_1), with Omega and Q_1 the quarter sum and
+    its first moment; Q_1 = Q(Q+1)/2 modulo 1 + i; the transfer law 2^j | N(B_(2,chi)) iff
+    2^(j-4) | N(Omega) for 5 <= j <= 9; and the fifth bit: if 16 | N(Omega), then 16 divides both
+    coordinates of B_(2,chi), and 32 | N(Omega) iff c0 = c1 (mod 32). Part B, for p = 5 (mod 8),
+    p > 5, and the quartic chi with chi(2) = i: the bridge beta_3 = (1 - i) beta + 4i (beta + F_0)
+    between B_(1,chi chi_8) and the eighth-interval sum F_0, proved by reindexing and the characters
+    modulo 8; for p = 5 (mod 16) the equivalence of 8 | beta_3 - (1 - i) beta, 2 | beta + F_0 and an odd
+    number of quadratic residues in (0, p/8); the next bit (1 + i)^3 | beta + F_0 - 2 as a congruence
+    modulo 4; the cross-level identity 2k = B_(2,(./p)) - sum (m/p) floor(m^2/p); and the twist units:
+    for every even function psi on residues modulo 2^N (N >= 2) whose values on odd residues are
+    congruent to 1 modulo an element pi with pi | 1 + i, the sum of chi(a) psi(a) a over a < 2^N p is
+    2^(N+1) p u with u = 1 modulo pi, so that B_(1,chi psi)/2 is a unit at 2 for every even character
+    psi of 2-power conductor.
+  authors:
+    - "Joseph S. Farland"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Joseph S. Farland"
+
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11R29", "11B68", "11R18", "11R23", "68V20"]
+
+sources:
+  - title: "The even quartic class: weight-two congruences, the quarter-sum ladder, and 2-primary class groups"
+    authors:
+      - "Joseph S. Farland"
+    type: "article"
+    location: "Preprint (Paper IV of the author's series), 2026"
+    relationship: "formalizes"
+    note: >-
+      The paper and this formalization have the same author. Formalized from the Part C additions to
+      Paper IV: the weight-two identity and the transfer law (item C1) and the fifth-bit theorem
+      (item C2), in the norm-divisibility form. Not formalized: the K_2 readings through the Birch-Tate
+      formula, the no-affine-formula certificate of C2, and the ladder conjecture and data of C3.
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+  - title: "The 2-adic interpolation of an odd quartic L-value: one power series, two towers, and the first derivative bit"
+    authors:
+      - "Joseph S. Farland"
+    type: "article"
+    location: "Preprint (Paper V of the author's series), 2026"
+    relationship: "formalizes"
+    note: >-
+      The paper and this formalization have the same author. Formalized: the first equality of Lemma
+      bridge, with a new elementary proof that does not use the measure; Theorem firstbit (ii) iff (iii);
+      the elementary core of the Proposition of Part D item D2; Theorem crosslevel at level four; and
+      the arithmetic content of Theorem unit for all even characters of 2-power conductor (the input
+      to Part D item D3), stated for an arbitrary commutative ring. Not formalized: the measure and the
+      power series U(T), its coefficients and the link between u_1 and the statements above; the
+      weight congruences and Theorem exactval; the level-eight congruence; the relative class number
+      formula through which twist_units gives v_2(h^-(K_n)) <= 1; and the Fitting ideal (item D4).
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
+  - title: "Congruences among generalized Bernoulli numbers"
+    authors:
+      - "J. Szmidt"
+      - "J. Urbanowicz"
+      - "D. Zagier"
+    type: "article"
+    location: "Acta Arith. 71 (1995), 273-278"
+    relationship: "background"
+    note: "Range evaluations of the same type as the weight-two identity and the bridge."
+    license: "unknown"
+    author_endorsement: "n/a"
+
+related_formalizations:
+  - id: "https://doi.org/10.5281/zenodo.23779531"
+    relationship: "builds-on"
+    note: "QuarterSumLadder by the same author (Paper IV). Its development is copied unchanged into QuarterSumLadder/ and supplies B2, Omega, the first three thresholds and the ladder."
+  - id: "https://doi.org/10.5281/zenodo.23673067"
+    relationship: "builds-on"
+    note: "BandParity by the same author (Paper I). Its development is copied unchanged into BandParity/ and supplies k, t, T = p (k + i t), the oddness of k and t, and the Coordinate Congruence."
+  - id: "https://doi.org/10.5281/zenodo.23902875"
+    relationship: "related"
+    note: "ConjCoord by the same author: the class number congruence behind Conjecture coord of Paper V, which reads Theorem firstbit through class numbers."
+
+status:
+  scope: >-
+    Formalized: the results listed under alignment. Not formalized: the class number, K_2 and Iwasawa
+    readings (the relative class number formula, Barkan's evaluation, Dirichlet's formula, the
+    Birch-Tate formula, Berndt's eighth-interval evaluation); the 2-adic measure, U(T) and the
+    statements about u_1; the level-eight congruence; certificates, conjectures and statistics.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude (Anthropic)"]
+      framework: "Claude.ai with code execution"
+      tool_setup: >-
+        AI-assisted: the Lean code was drafted and repaired by Claude against the author's statements
+        and proofs, compiled with lake, and the export of Solution was checked with the Lean kernel,
+        nanoda and con-ron through lake comparator.
+      cost:
+        wall_time: "about one day"
+        spend_usd: "subscription-based"
+        hardware: "API-only plus cloud workspace"
+      prompting_notes: "The model was given the statements and proofs of Parts C and D and asked to formalize them without sorry or native_decide; the elementary proofs of the bridge and of twist_units were found during formalization."
+  spend_usd: "subscription-based"
+  notes: >-
+    The author chose the scope: the elementary results of Parts C and D, so that Papers IV and V can
+    cite them instead of reproving them.
+
+fidelity:
+  divergences: >-
+    Valuations are stated as divisibility: lambda_pow_dvd_iff shows (1 + i)^j | z iff 2^j | N(z), and the
+    transfer law is stated for 5 <= j <= 9. Class numbers are not formalized: N(Omega) stands for
+    h^-(K)/2, kappa is the Legendre sum over (0, p/4), and the residue count in eighth_interval_bit is
+    stated with the Legendre symbol. beta = k + i t uses the coset sums of BandParity; beta_3 and the
+    cross-level B_(2,(./p)) are defined by integer division, with exactness proved. The bridge is proved
+    by reindexing a -> <p - 8a> modulo 8p and the four characters modulo 8, not through the measure.
+    twist_units is stated for an arbitrary commutative ring R, a ring map iota from Z[i], an element pi
+    and a function psi with the listed properties; the reading for a Dirichlet character psi of
+    conductor 2^N, with R = Z[zeta] and pi = zeta - 1, is in the docstring and not formalized.
+    beta3_half_lambda_unit is the case N = 3 with R = Z[i] and pi = 1 + i.
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Joseph S. Farland"
+  notes: >-
+    The definitions in Challenge.lean are copied verbatim from the three developments and compared by
+    Comparator, bodies included (no definition holes). check/statements.py recomputes every statement
+    in exact arithmetic: Part A for both quartic characters modulo all 556 primes p = 1 (mod 8) below
+    20000, Part B modulo all 568 primes p = 5 (mod 8) with 5 < p < 20000, and twist_units for the even
+    characters of conductor 16 and 32 at p < 700. No external referee has reviewed the formalization.
+
+alignment:
+  namespace: "QuarticBridge"
+  statements:
+    - source: "Valuation at 1 + i: (1 + i)^j | z iff 2^j | N(z)"
+      lean: "QuarticBridge.lambda_pow_dvd_iff"
+      module: "Challenge"
+      status: "proved"
+    - source: "Paper IV, item C1, the weight-two identity"
+      lean: "QuarticBridge.weight_two_moment_identity"
+      module: "Challenge"
+      status: "proved"
+    - source: "Paper IV, item C1, Q_1 modulo 1 + i"
+      lean: "QuarticBridge.quarter_moment_mod_lambda"
+      module: "Challenge"
+      status: "proved"
+    - source: "Paper IV, item C1, the transfer law"
+      lean: "QuarticBridge.weight_two_transfer"
+      module: "Challenge"
+      status: "proved"
+    - source: "Paper IV, item C2, the fifth bit"
+      lean: "QuarticBridge.weight_two_fifth_bit"
+      module: "Challenge"
+      status: "proved"
+    - source: "Paper V, Lemma bridge (first equality)"
+      lean: "QuarticBridge.eighth_interval_bridge"
+      module: "Challenge"
+      status: "proved"
+    - source: "Paper V, Theorem firstbit (ii) iff (iii)"
+      lean: "QuarticBridge.eighth_interval_bit"
+      module: "Challenge"
+      status: "proved"
+    - source: "Paper V, item D2, the next bit (elementary core)"
+      lean: "QuarticBridge.eighth_interval_next_bit"
+      module: "Challenge"
+      status: "proved"
+    - source: "Paper V, Theorem crosslevel at level four"
+      lean: "QuarticBridge.cross_level_identity"
+      module: "Challenge"
+      status: "proved"
+    - source: "Paper V, Theorem unit; item D3 (arithmetic input)"
+      lean: "QuarticBridge.twist_units"
+      module: "Challenge"
+      status: "proved"
+    - source: "Paper V, Theorem unit at N = 3"
+      lean: "QuarticBridge.beta3_half_lambda_unit"
+      module: "Challenge"
+      status: "proved"
+    - source: "Paper V, Section 2: k and t are odd (h^-(K_p) is odd)"
+      lean: "QuarticBridge.beta_coordinates_odd"
+      module: "Challenge"
+      status: "proved"
