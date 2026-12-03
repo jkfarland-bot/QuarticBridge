@@ -29,10 +29,24 @@ classification:
   msc2020: ["11R29", "11B68", "11R18", "11R23", "68V20"]
 
 sources:
+  - title: "The eighth-interval bridge and the weight-two transfer for quartic characters, formalized in Lean"
+    authors:
+      - "Joseph S. Farland"
+    type: "paper"
+    identifier: "https://doi.org/10.5281/zenodo.24775177"
+    location: "Preprint, Zenodo, 2026 (v1.0: doi:10.5281/zenodo.24775178)"
+    relationship: "formalizes"
+    note: >-
+      The companion paper of this repository, by the same author. It states every compared theorem
+      with a proof that follows the formal one, gives the reindexing behind the bridge for every
+      r >= 2 (only r = 8 is formalized), and has the literature account and the correspondence table
+      between its results and the Lean names.
+    license: "CC-BY-4.0"
+    author_endorsement: "participated"
   - title: "The even quartic class: weight-two congruences, the quarter-sum ladder, and 2-primary class groups"
     authors:
       - "Joseph S. Farland"
-    type: "article"
+    type: "paper"
     location: "Preprint (Paper IV of the author's series), 2026"
     relationship: "formalizes"
     note: >-
@@ -45,7 +59,7 @@ sources:
   - title: "The 2-adic interpolation of an odd quartic L-value: one power series, two towers, and the first derivative bit"
     authors:
       - "Joseph S. Farland"
-    type: "article"
+    type: "paper"
     location: "Preprint (Paper V of the author's series), 2026"
     relationship: "formalizes"
     note: >-
@@ -59,12 +73,31 @@ sources:
       formula through which twist_units gives v_2(h^-(K_n)) <= 1; and the Fitting ideal (item D4).
     license: "CC-BY-4.0"
     author_endorsement: "participated"
+  - title: "Sur des sommes de caracteres liees aux nombres de classes des corps abeliens imaginaires"
+    authors:
+      - "P. Barkan"
+    type: "paper"
+    location: "C. R. Acad. Sci. Paris Ser. A-B 281 (1975), 887-890"
+    relationship: "background"
+    note: "The half and quarter sums, the cases r = 2 and r = 4 of the range evaluation behind the bridge."
+    license: "unknown"
+    author_endorsement: "n/a"
+  - title: "Class number formulae of Dirichlet type"
+    authors:
+      - "R. H. Hudson"
+      - "K. S. Williams"
+    type: "paper"
+    location: "Math. Comp. 39 (1982), 725-732"
+    relationship: "background"
+    note: "Range evaluations of character sums over intervals (0, p/r), of the type of the bridge."
+    license: "unknown"
+    author_endorsement: "n/a"
   - title: "Congruences among generalized Bernoulli numbers"
     authors:
       - "J. Szmidt"
       - "J. Urbanowicz"
       - "D. Zagier"
-    type: "article"
+    type: "paper"
     location: "Acta Arith. 71 (1995), 273-278"
     relationship: "background"
     note: "Range evaluations of the same type as the weight-two identity and the bridge."
@@ -134,6 +167,10 @@ review:
     in exact arithmetic: Part A for both quartic characters modulo all 556 primes p = 1 (mod 8) below
     20000, Part B modulo all 568 primes p = 5 (mod 8) with 5 < p < 20000, and twist_units for the even
     characters of conductor 16 and 32 at p < 700. No external referee has reviewed the formalization.
+    Novelty is claimed only relative to the sources searched: the range evaluations behind the bridge are
+    classical (Barkan; Hudson and Williams; Szmidt, Urbanowicz and Zagier), and what is offered for them
+    is the uniform reindexing and the machine-checked proof; the transfer law and the fifth bit were not
+    found in the sources searched.
 
 alignment:
   namespace: "QuarticBridge"

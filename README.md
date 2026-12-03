@@ -72,11 +72,26 @@ No `sorry`, no `native_decide`. Every result depends only on `propext`, `Classic
   coefficient `u₁`; the weight congruences and the exact valuation theorem; the level-eight congruence;
   the Fitting ideal (item D4); the `K₂` readings of items C1 and C2; certificates, conjectures and data.
 
+## Sources and novelty
+
+The results are stated and proved in the companion paper
+([10.5281/zenodo.24775177](https://doi.org/10.5281/zenodo.24775177)), which has the literature account and
+a table matching its results to the Lean names; they are the elementary results added to Papers IV and V
+of the author's series. The range evaluations behind the bridge are classical: Barkan's half and quarter
+sums (C. R. Acad. Sci. Paris 281, 1975), Hudson and Williams (Math. Comp. 39, 1982), and Szmidt,
+Urbanowicz and Zagier (Acta Arith. 71, 1995). For them this repository offers the reindexing, uniform in
+`r`, as the route from the interval `(0, p/r)` to a residue class, and a machine-checked proof at `r = 8`.
+The transfer law and the fifth bit were not found in the sources searched. Novelty is claimed only
+relative to that search. The developments of QuarterSumLadder and BandParity are reused unchanged;
+ConjCoord, by the same author, proves the class number congruence that turns `eighth_interval_bit` into
+Paper V's Conjecture coord.
+
 ## Authorship
 
 The mathematics and the statements are the author's, who chose the scope. The Lean code was drafted
 and repaired with the help of an AI system (Claude, Anthropic) and is checked by the kernels named
-above. No external referee has reviewed the formalization. Apache License 2.0.
+above; the elementary proofs of the bridge and of the twist units were found by Claude during the
+formalization. No external referee has reviewed the formalization. Apache License 2.0.
 
 ## Citation
 
