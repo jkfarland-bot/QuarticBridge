@@ -1,0 +1,53 @@
+{
+  "title": "QuarticBridge: a Lean 4 formalization of the weight-two transfer and the eighth-interval bridge",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Farland, Joseph S.",
+      "orcid": "0009-0007-6809-804X"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "quartic characters",
+    "generalized Bernoulli numbers",
+    "class numbers",
+    "Iwasawa theory",
+    "Lean 4",
+    "Mathlib",
+    "formal verification"
+  ],
+  "communities": [
+    {
+      "identifier": "lean-number-theory"
+    }
+  ],
+  "description": "<p>Lean 4 / Mathlib formalization accompanying J. S. Farland, \"The eighth-interval bridge and the weight-two transfer for quartic characters, formalized in Lean\". It formalizes the elementary results added to Papers IV and V of the author's series on quartic characters.</p><p>The eighth-interval bridge: for a prime p = 5 (mod 8), p &gt; 5, and the quartic character chi with chi(2) = i, put beta = B_{1,chi} = k + it and F_0 = sum of chi(n) over 0 &lt; n &lt; p/8. Then B_{1,chi chi_8} = (1 - i) beta + 4i (beta + F_0), where chi_8 is the even character of conductor 8. The proof reindexes (0, p) by a -&gt; &lt;p - 8a&gt; modulo 8p, which turns F_0 into the sum of chi(c) c over c = 5 (mod 8), and reads that class through the four characters modulo 8. From the bridge: for p = 5 (mod 16), 8 | B_{1,chi chi_8} - (1 - i) beta if and only if 2 | beta + F_0, if and only if the number of quadratic residues in (0, p/8) is odd; if 2 | beta + F_0, then (1 + i)^3 | beta + F_0 - 2 if and only if Re((1 + i) F_0) = Q - kappa (mod 4); and 2k = p^(-1) sum (m/p) m^2 - sum (m/p) floor(m^2/p).</p><p>Twist units: for any commutative ring R, ring map iota from Z[i] to R, element pi with pi | 1 + iota(i), and function psi on residues modulo 2^N (N &gt;= 2) that vanishes on even residues, is even, and has pi | psi(r) - 1 on odd residues, the sum of iota(chi(a)) psi(a) a over 0 &lt;= a &lt; 2^N p is 2^(N+1) p u with pi | u - 1. For an even Dirichlet character psi of 2-power conductor and pi = zeta - 1, this says that B_{1,chi psi}/2 is a unit at 2 (the reading is documented, not formalized).</p><p>The weight-two transfer: for p = 1 (mod 8) and a quartic character chi with w = chi(2), (7 + 2w) B_{2,chi} = 4(p Omega - 4 Q_1), where Omega is the quarter sum and Q_1 its first moment; Q_1 = Q(Q + 1)/2 modulo 1 + i; for 5 &lt;= j &lt;= 9, 2^j | N(B_{2,chi}) if and only if 2^(j-4) | N(Omega); and if 16 | N(Omega), then 32 | N(Omega) if and only if c_0 = c_1 (mod 32). With h^-(K) = 2N(Omega) for the imaginary cyclic quartic field of conductor 4p (quoted, not formalized), the last statement decides 64 | h^-(K) given 32 | h^-(K).</p><p>The developments of QuarterSumLadder and BandParity are copied unchanged into the repository. The statements are in Challenge.lean. Lean's comparator checks them against the proofs, with the definition bodies compared, and the proofs are replayed in the Lean, nanoda and con-ron kernels. No sorry, no native_decide; standard axioms only. The changes in each version are described in the release notes on GitHub: <a href=\"https://github.com/jkfarland-bot/QuarticBridge/releases\">github.com/jkfarland-bot/QuarticBridge/releases</a>.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jkfarland-bot/QuarticBridge",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.23779531",
+      "relation": "continues",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.23673067",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.23902875",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "software"
+    }
+  ],
+  "notes": "AI assistance: the Lean code in this record was drafted and repaired by Claude (Anthropic), an AI model, from the author's statements and proofs, and compiled with lake; the elementary proofs of the eighth-interval bridge and of the twist units were found by Claude during the formalization. Every proof is checked by the Lean kernel, and Comparator replays the solution against the statement file under the Lean, NanoDa and con-ron kernels. The author, Joseph S. Farland, chose the scope, directed the work, and is responsible for the contents. No external human reviewer has checked the formalization."
+}

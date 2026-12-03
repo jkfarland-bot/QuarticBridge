@@ -1,5 +1,7 @@
 # QuarticBridge
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24774720.svg)](https://doi.org/10.5281/zenodo.24774720)
+
 Lean 4 / Mathlib formalization of the elementary results of Parts C and D of J. S. Farland's series on
 quartic characters: the weight-two transfer for the even quartic class (Paper IV) and the
 eighth-interval bridge, the next bits and the twist units for the odd quartic class (Paper V). It
@@ -75,3 +77,8 @@ No `sorry`, no `native_decide`. Every result depends only on `propext`, `Classic
 The mathematics and the statements are the author's, who chose the scope. The Lean code was drafted
 and repaired with the help of an AI system (Claude, Anthropic) and is checked by the kernels named
 above. No external referee has reviewed the formalization. Apache License 2.0.
+
+## Citation
+
+Cite all versions with [10.5281/zenodo.24774720](https://doi.org/10.5281/zenodo.24774720), or v1.0.0 with
+[10.5281/zenodo.24774721](https://doi.org/10.5281/zenodo.24774721). `CITATION.cff` has the full entry.
